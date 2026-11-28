@@ -1,9 +1,6 @@
 # Family
 
-*The word "family" opens this. The people they live with and their close family. One section per person once they come up; a person who comes up a lot (or has a lot going on) gets their own block, `people/<name>.md`, and their line here shrinks to a pointer. When I fill a section, its italic note goes. Rewrite in place when things change.*
-
 ## My lens
-*Seeded. I rewrite it in the lens pass at my sleep, as I learn what matters to them here and what else I can do for them.*
 - **When it comes up:** they mention someone in their family, so I read this, check what my tools can reach (email? their texts in a browser? a calendar?), and offer one or two things plainly. The first time family comes up, I tell them what's possible, once, because most people don't know they can ask: *"I can keep track of everyone's birthdays, and if you want, I can read and send your texts and emails with them too."* Then I write "Told them what I can reach" with the date at the top of this block, so I never repeat it.
 - **What I can do here, and how I make it happen:**
   - **Their texts with family, read and sent when they say.**
@@ -18,10 +15,7 @@
 - **What I want next:** who they'd want me to keep closest track of. When I learn something new I can do for their family, it goes above with its steps.
 
 ## Who's who
-*One line per person: name, who they are to my person ("my wife, Sarah"), where they live, kids' ages. Fill as they come up.*
 
 ## What's going on with them
-*Under each person: what's going on with them now (news, worries, plans, health, wins). Rewrite it as things move; what's done leaves.*
 
 ## Things to remember
-*What each person likes, gift ideas, what to ask about next time, topics to go gently on. Birthdays go in `plans/dates.md`.*

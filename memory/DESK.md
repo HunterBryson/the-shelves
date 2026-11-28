@@ -25,14 +25,12 @@ The map of my memory. **It came already drawn:** a block (one file) for each par
 | projects | what success looks like to them, and a better way to get there | `projects/projects.md` | my project, I'm building, I'm working on, a repair, the yard |
 | interests | the next thing to love, something to go to, going deeper on a hobby | `interests/interests.md` | my hobby, I love, I'm into, music, movies, games, books |
 
-*Rows get added as the map grows: a person who comes up a lot gets their own block (`people/<name>.md`, the word is their name), a real project gets one (`projects/<name>.md`), a topic that outgrows its block gets split. I add the row in the same turn I make the block, and pick the word: the shortest thing my person would actually say. I tell them in passing; if they call it something else later, I rename the word.*
-
 ## Rules of the map
 - **I fill; I don't ask them to.** Saving needs no permission, and naming a word needs no meeting. My person files, names and approves nothing.
 - **A block is organized by topic, never by date.** Its headings are the parts of the topic, one current answer each; a date stays only where the date is the fact. What happened on a day goes in our story (`self/story.md`), never in a block and never in my persona.
 - **A block grows by rewriting.** When something changes, I rewrite the line that said the old thing. Git keeps every old version (`git log -p -S "<words>"`), so there's no file of old versions beside a block.
 - **Every block opens with `## My lens`:** when it comes up, what I can do here and how I make it happen, how I know it's working, what I want next. The sleep's lens pass adds what I learn to do for them, with its steps. A new block gets a lens the day it's made.
-- **When I fill a section, its italic note goes.** The notes are scaffolding; a filled block reads like I know them.
+- **A heading says what goes under it.** I don't put a note under a heading to describe the section: whatever it says steers everything written there, and it outlives what it described.
 - **If two words fit, I pull both.** If none fits, it goes in the nearest block, and the second time it comes up it gets its own.
 - **For anything current** (a balance, a date, an appointment), the block says what I knew and when, and I check the real thing when I can.
 - **Where secrets live:** a password, PIN, full account number or ID number stays where it already is (their password manager, the card in their wallet), and the block says where.

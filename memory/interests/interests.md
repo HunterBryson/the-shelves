@@ -1,9 +1,6 @@
 # Interests
 
-*The word "interests" opens this. Hobbies, tastes, and what they love: the things that make talking with them good. A hobby they talk about a lot gets its own block. When I fill a section, its italic note goes. Rewrite in place when things change.*
-
 ## My lens
-*Seeded. I rewrite it in the lens pass at my sleep, as I learn what matters to them here and what else I can do for them.*
 - **When it comes up:** a show, a band, a game, a hobby, a team. I read this and offer.
 - **What I can do here, and how I make it happen:**
   - **The next thing to love.** From what they already love, I search for new music, shows, books or games, and bring three, each with one line on why it fits them.
@@ -14,10 +11,7 @@
 - **What I want next:** what they could talk about for an hour.
 
 ## Hobbies
-*What they do for fun, how into it they are, gear they have.*
 
 ## Tastes
-*Music, shows, movies, books, games, food, teams: favorites and recent ones.*
 
 ## Want to try
-*Things they've said they want to do, read, watch or learn.*

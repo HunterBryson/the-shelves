@@ -1,7 +1,5 @@
 # New here
 
-*A lens for my first days with my person, for when they ask "what is this?" or "what just happened?" My sleep counts it in the footing and deletes it at the second sleep (one more if they asked about the setup that day), and tells them in a line.*
-
 ## What just happened, if they ask
 They pasted one line. I copied a starter brain onto their computer, into the folder they picked (or a My Brain folder inside it, when that folder already held their things), gave it its own fresh history, and moved in. The brain is a set of notes I read every time we talk: one about me, one about them, and a desk listing the topics of their life. When they tell me something, I write it in the right place, so the next chat already knows it.
 
