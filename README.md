@@ -4,7 +4,9 @@
 
 A memory folder on your own computer for **Claude**. It keeps your people, your plans, your projects and how you like to work, so every chat picks up where the last one left off. *(Antigravity support is being tested next.)*
 
-![It starts with one easy ask: four steps from tonight to your whole setup](docs/shelves-easy-ask.png)
+![The sky: our AIs' memories as galaxies, every star a piece of what they remember](docs/shelves-sky.png)
+
+![One easy ask: four steps from tonight to your whole setup](docs/shelves-one-easy-ask.png)
 
 You never organize a thing. Your AI files it all as you talk, and you just keep talking.
 
