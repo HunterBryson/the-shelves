@@ -45,13 +45,13 @@ All you need is **your own computer** (Windows or Mac—hosted web or phone chat
 
 Your folder starts with an area for each part of a life, and each one already knows what your AI can do there. Pick one and ask:
 
-- **You:** *"Here's what I'm working toward this year."* → it keeps it, and brings it up when it matters.
+- **You:** *"Let me tell you about something I really love."* → it asks the good questions and keeps every bit → next time it's already up to speed, and it might just build you something for it.
 - **Family & friends:** *"Read my texts from this week. Who's waiting on me?"* → a short list, the replies drafted, sent when you say.
 - **Money:** *"Here's my bank statement. What am I paying for?"* → the subscriptions you forgot about, found.
 - **Work:** *"Connect to my work Slack."* → who's who, and what needs you today.
 - **Health:** *"Here's a photo of my prescription."* → a reminder on your phone before it runs out.
-- **Tech:** *"My computer's acting weird."* → it looks, fixes it, and tells you what it did.
-- **Goals & dates:** *"Linda's birthday is the 4th."* → a reminder where you'll actually see it.
+- **Tech:** *"Get fully up to speed on my PC and everything plugged into it."* → it reads your machine, your screens and your gear → from then on it knows exactly what it's working with.
+- **Goals & dates:** *"I want to finally learn guitar this year."* → a practice plan that fits your week → reminders on your calendar, and it checks in on how it's going.
 - **Builds:** *"Set up [the Den](https://github.com/HunterBryson/the-den) for us."* → a table opens on your screen → drop in a photo, a list or a link, and you both work on it right there.
 - **Your AI:** *"Pick a name for yourself, and talk to me like a friend."* → it picks one, and keeps it.
 
