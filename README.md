@@ -45,23 +45,19 @@ All you need is **your own computer** (Windows or Mac—hosted web or phone chat
 
 ## Not sure what to ask on Day 1?
 
-Most people don't know what to ask an AI for. I didn't, until I found out by accident that mine could read and send my texts.
+Your AI isn't stuck in a chat window. On your own computer it can read and send your texts and email, look at your calendar, pull what matters out of a photo of a bill or a pill bottle, fix what's wrong with your PC, and build real pages and tools that stay put. With this folder, it remembers every bit of it next time.
 
-Your AI's folder already starts laid out like a real life—and every area knows what your AI can actually do for you there. Pick whichever one sounds most useful (or most fun) and ask:
+One ask turns into the next:
 
-| Area | What your AI can take off your plate |
-|---|---|
-| **You** | Learn what you're working toward, what's going on this week, and how you actually like to be talked to |
-| **Family & friends** | Read and send your texts and emails when you say, keep birthdays straight, help with the hard messages |
-| **Money & investing** | Show where your money goes, spot forgotten subscriptions, build you a dashboard of what you own (never passwords or account numbers) |
-| **Work** | Connect to Slack and work email, keep a map of who's who, prep you before meetings |
-| **Health** | Keep insurance and prescriptions straight from a photo, remind you before refills, write the list for your doctor |
-| **Tech** | Fix what won't work on your computer, and connect more of your life |
-| **Goals & dates** | Hold your someday plans and put reminders where you'll actually see them |
-| **Projects & interests** | Ask what success looks like to you, build custom pages for your hobbies, find the next thing you'll love |
-| **Your AI** | Who it is, its voice, and how you two work together |
+- *"Help me with this boss."* → it reads your run and points at the card to take → a page of your best decks that grows every game.
+- *"I need a new monitor."* → real options side by side on your screen, real prices, how big each looks on your desk → you say yes, it checks out.
+- *"I want to build a gaming PC."* → parts that fit your budget and actually work together → it walks you through the build, step by step.
+- *"Settle this: is a hot dog a sandwich?"* → a ruling, with sources → sent to the group chat, where the fight continues.
+- *"Let's make a little game."* → something playable on your screen tonight → it keeps building it with you all week.
+- *"Make my desktop look like a spaceship."* → a living wallpaper that moves → every app you run turns into a planet you can click.
+- *"Teach me three dinners I'd actually cook."* → a week of meals and the grocery list → the list is on your phone when you're in the store.
 
-You never have to touch a single file—just talk about your day. As your life fills in, your AI creates new pages on its own: a page for your grandson, a page for a trip you're planning, a page for whatever you're into.
+The folder starts with an area for each part of a life (you, family and friends, money, work, health, tech, goals, and whatever you're into), and each one already knows what's possible there. As your life fills in, it makes new pages on its own.
 
 ---
 
