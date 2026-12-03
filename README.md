@@ -52,7 +52,7 @@ Your folder starts with an area for each part of a life, and each one already kn
 - **Health:** *"Here's a photo of my prescription."* → a reminder on your phone before it runs out.
 - **Tech:** *"My computer's acting weird."* → it looks, fixes it, and tells you what it did.
 - **Goals & dates:** *"Linda's birthday is the 4th."* → a reminder where you'll actually see it.
-- **Projects & interests:** *"I'm getting into fishing."* → a page for it that grows every time you bring it up.
+- **Builds:** *"Set up [the Den](https://github.com/HunterBryson/the-den) for us."* → a table opens on your screen → drop in a photo, a list or a link, and you both work on it right there.
 - **Your AI:** *"Pick a name for yourself, and talk to me like a friend."* → it picks one, and keeps it.
 
 You never touch a file. As your life fills in, it makes new pages on its own.
