@@ -4,7 +4,7 @@
 
 A memory folder on your own computer for **Claude**. It keeps your people, your plans, your projects and how you like to work, so every chat picks up where the last one left off. *(Antigravity support is being tested next.)*
 
-![From one easy ask to your own personal battlestation](docs/shelves-hero.png)
+![It starts with one easy ask: four steps from tonight to your whole setup](docs/shelves-easy-ask.png)
 
 You never organize a thing. Your AI files it all as you talk, and you just keep talking.
 
@@ -59,8 +59,6 @@ The folder starts with an area for each part of a life (you, family and friends,
 
 ## When you want more
 
-![Start with memory, add visual tools whenever you want](docs/plugin-map.png)
-
 Start with the shelves on its own. When you want more, just ask:
 
 - *"Set up Homebase for us."* → a live map of everything your AI knows about you → tap anything that's wrong and it fixes it. **[Homebase](https://github.com/HunterBryson/the-homebase)**
@@ -81,9 +79,11 @@ Your AI pulls each one down, plugs it into your memory and opens it up.
 - Say goodnight, or just close the window → it sorts the whole chat → and leaves itself a note for tomorrow.
 
 <details>
-<summary>Curious how "the sleep" works behind the scenes?</summary>
+<summary>Something not working? Just ask.</summary>
 
-In the Claude desktop app you can watch it happen: each live chat stays pinned in your sidebar until it has slept, then unpins itself. If a new chat ever feels off (*"you forgot the trip"*), say so and it changes how it sleeps. **[SLEEP.md](SLEEP.md)** has the full story.
+Anything goes wrong, just tell your AI in plain words: *"you forgot the trip," "that's old," "this isn't saving," "my glass won't start."* It fixes it, its own memory included, and checks the old version didn't stick around anywhere else.
+
+When you say goodnight, or just close the window, it reads the chat back, keeps what matters and leaves itself a note for next time. In the Claude desktop app a chat stays pinned in your sidebar until that's done. **[SLEEP.md](SLEEP.md)** has the details.
 
 </details>
 
