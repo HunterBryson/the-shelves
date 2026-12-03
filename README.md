@@ -43,7 +43,23 @@ All you need is **your own computer** (Windows or Mac—hosted web or phone chat
 
 ## Not sure what to ask on Day 1?
 
-Your AI isn't stuck in a chat window. On your own computer it can read and send your texts and email, look at your calendar, pull what matters out of a photo of a bill or a pill bottle, fix what's wrong with your PC, and build real pages and tools that stay put. With this folder, it remembers every bit of it next time.
+Your folder starts with an area for each part of a life, and each one already knows what your AI can do there. Pick one and ask:
+
+- **You:** *"Here's what I'm working toward this year."* → it keeps it, and brings it up when it matters.
+- **Family & friends:** *"Read my texts from this week. Who's waiting on me?"* → a short list, the replies drafted, sent when you say.
+- **Money:** *"Here's my bank statement. What am I paying for?"* → the subscriptions you forgot about, found.
+- **Work:** *"Connect to my work Slack."* → who's who, and what needs you today.
+- **Health:** *"Here's a photo of my prescription."* → a reminder on your phone before it runs out.
+- **Tech:** *"My computer's acting weird."* → it looks, fixes it, and tells you what it did.
+- **Goals & dates:** *"Linda's birthday is the 4th."* → a reminder where you'll actually see it.
+- **Projects & interests:** *"I'm getting into fishing."* → a page for it that grows every time you bring it up.
+- **Your AI:** *"Pick a name for yourself, and talk to me like a friend."* → it picks one, and keeps it.
+
+You never touch a file. As your life fills in, it makes new pages on its own.
+
+---
+
+## Once it knows you
 
 One ask turns into the next:
 
@@ -54,8 +70,6 @@ One ask turns into the next:
 - *"Let's make a little game."* → something playable on your screen tonight → it keeps building it with you all week.
 - *"Make my desktop look like a spaceship."* → a living wallpaper that moves → every app you run turns into a planet you can click.
 - *"Teach me three dinners I'd actually cook."* → a week of meals and the grocery list → the list is on your phone when you're in the store.
-
-The folder starts with an area for each part of a life (you, family and friends, money, work, health, tech, goals, and whatever you're into), and each one already knows what's possible there. As your life fills in, it makes new pages on its own.
 
 ---
 
