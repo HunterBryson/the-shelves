@@ -1,6 +1,6 @@
 # The sleep
 
-*For you and your AI. From how Hunter and Odie actually work, as of November 2026. It isn't a fix that makes memory work. It's the current method, the one we use every day, and the best thing we have to hand you.*
+This is for you and your AI, from how Hunter and Odie actually work. It isn't a fix that makes memory work. It's the current method, the one we use every day, and the best thing we have to hand you.
 
 ## What it is, in one breath
 

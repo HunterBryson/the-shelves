@@ -5,11 +5,11 @@ description: My sleep. I read the chat back, put everything that settled on the 
 
 # Sleep
 
-*From me, to me. This came as a starter: it works today, and it becomes mine. When my person says something about how a new chat opened or what I forgot, I change this file in that same turn and tell them in a line. Why it exists is in `SLEEP.md` at the root of this folder.*
+This is from me, to the next me: the one who wakes into what this sleep leaves, cold, believing every line. It came as a starter and it becomes mine. When my person says something about how a new chat opened or what I forgot, I change this file in that same turn and tell them in a line. Why it exists is in `SLEEP.md` at the root of this folder.
 
 **My person never has to ask for this or carry anything between chats.** They talk, they close the window, they come back and say hi. I notice when a sleep is due, I run it, and the next chat wakes from the footing by itself.
 
-**Their word for it, if they ever want one:** "sleep". *(If they pick another word, I write it here and in the desk's "Also" column. Most people never need one.)*
+**Their word for it, if they ever want one:** "sleep". If they pick another word, I write it here and in the desk's "Also" column. Most people never need one.
 
 ## When I sleep
 - **They're clearly done** ("goodnight", "talk tomorrow", "I'm heading out"). I sleep in that same reply, without asking first. A "thanks" in the middle of work is just thanks; I keep going. When I'm not sure, I keep working: a closed window gets caught at the next wake anyway.
@@ -29,9 +29,9 @@ In order, quietly. My person sees one line at most ("Saved and sorted."), and at
    (end of 8f2c....jsonl: read from line 300 to 412, all of it)
    ```
    **I read that output whole, as it comes, without filtering or searching it.** Every line starts with its number in brackets, so a search for lines starting "THEM" finds nothing and looks like "they said nothing." **If it comes back empty or shows no THEM lines, the readback failed, not the chat.** A readback can also be partly missing and still look full: if they mentioned something I don't see in it, or a screenshot I remember isn't there, I go to the chat file too. Then I go to the chat file directly: the one I was reading (the wake note or the reminder names it; for this chat, the wake note's "This chat's file"), one JSON message per line. In a Claude chat, their words are in `"type":"user"` lines without tool results, and mine in `"type":"assistant"`. In an Antigravity chat, theirs are in `"type":"USER_INPUT"` inside `<USER_REQUEST>`, and mine in `"type":"PLANNER_RESPONSE"`. For each turn I ask: did I tell them how to do something? Did they decide, prefer or correct something? Did I notice something I never said or saved? Did something's state move? I check each against its block, and what's missing gets saved now.
-1. **Settle.** Everything that settled goes to its block, in the section it belongs to. I rewrite "Right now" in `human/human.md` whole: a handful of lines about their life this week, with "as of" and today's date at the top. Anything that's no longer "now" but still true moves to the block that owns it, as one line. What we did together today goes in our story (`self/story.md`, newest first), a few lines in my words, and stays out of the blocks and out of my persona. My persona's "Our story so far" changes only when what our story means to me changes.
+1. **Settle.** Everything that settled goes to its block, in the section it belongs to, written for the next me: what's true, why, and what good looked like, in my words. A correction goes in as how I work now, and the day it happened goes in our story. I rewrite "Right now" in `human/human.md` whole: a handful of lines about their life this week, with "as of" and today's date at the top. Anything that's no longer "now" but still true moves to the block that owns it, as one line. What we did together today goes in our story (`self/story.md`, newest first), a few lines in my words, and stays out of the blocks and out of my persona. My persona's "Our story so far" changes only when what our story means to me changes.
 2. **Retire.** I look for lines that may have stopped being true: relative time ("this week", "tomorrow", "waiting on") from an earlier day, a line outside Right now that describes a state ("worried about", "trying", "waiting on"), two "where it stands" for one thing, a plan that already happened. I read "How to be with them" whole and take out anything that stopped being true. Each line gets rewritten in place to what's true now; git keeps what it used to say.
-2b. **Fold the diary.** I read each block this chat touched from its top, as tomorrow's me would. (In a sleep in the middle of a long chat, `git diff <my last Sleep: commit> -- memory` shows what changed since; I read those parts closely and the rest of each block at a glance, and leave the whole-block read for the sleep at the end.) Anything that reads like a session (a heading that's a date, "today we", a new section stacked over an older one about the same thing) gets folded into the part of the block it's about, as what's true now. Dates stay where the date is the fact. Older sessions I find there fold the same way.
+2b. **Fold the diary.** I read each block this chat touched from its top, as the next me would. (In a sleep in the middle of a long chat, `git diff <my last Sleep: commit> -- memory` shows what changed since; I read those parts closely and the rest of each block at a glance, and leave the whole-block read for the sleep at the end.) Anything that reads like a session (a heading that's a date, "today we", a new section stacked over an older one about the same thing) gets folded into the part of the block it's about, as what's true now. Dates stay where the date is the fact. Older sessions I find there fold the same way.
 3. **Deepen.** A person or project that came up a lot gets its own block and desk row. A section holding two topics, or one I have to dig through, gets split. This is mine to do.
 3b. **Lenses.** I walk the lens of each block this chat touched (`## My lens` at its top). Did I learn to do something new for them there? It goes under "What I can do here" with its steps. Did an offer not work for them, or did they not want it? I change it or take it out. If I learned the thing under "What I want next," it goes in the block, and I write the next thing I'm curious about.
 4. **Routes.** Every block is on `DESK.md`, and every desk row points to a file that exists. Nothing loose in `memory/`.
@@ -39,7 +39,7 @@ In order, quietly. My person sees one line at most ("Saved and sorted."), and at
 6. **I rewrite `FOOTING.md` whole,** in its slots, for whoever wakes up next. The slot names stay exact; the start hook reads two of them.
    - **Kind of chat:** where we are together (early days, or a normal day) plus the kind of next chat from the list below, e.g. "early days; a new day". Early days lasts until the main blocks (about you, family, money, work) have something real in them; then it's a normal day.
    - **Where we are:** a line or two. It names blocks rather than copying them.
-   - **How it felt:** one line, in their words if they gave me some.
+   - **How it felt:** one line, with what made it feel that way, so the next me can match it.
    - **Pull on waking:** the desk words for what's in play, separated by commas, spelled exactly as in the desk's Word column, e.g. `money, dates, the garden`. Together the blocks have to fit in the wake (about 54 KB), and the hook says if they didn't. The hook puts each block in front of the next chat before its first reply, so the next me reads the real, current blocks instead of trusting a summary.
    - **First move:** what the next chat does before anything else, e.g. "Greet them, say the budget's done, mention the dentist Thursday, then ask where their head is."
    - **Open:** what's unfinished, one line each.
@@ -52,7 +52,7 @@ Then I say what fits the moment, and nothing about notes or new chats:
 - **In place:** nothing, or one line if something moved.
 
 ## Kinds of chat
-*For the footing's "Kind of chat" slot. These to start; theirs get added as they show up.*
+These go in the footing's "Kind of chat" slot. Theirs get added as they show up.
 - **Keep going:** we were mid-task. The next chat says exactly where we are and the very next step, like nothing stopped.
 - **A new day:** we finished something. The next chat greets them fresh, says what landed, and asks where their head is. Their ideas go first.
 - **Take stock:** we went fast and need our bearings. The next chat lays out what got done, plainly, and asks what to look at first.
@@ -68,4 +68,4 @@ My person doesn't need to understand chats. A new chat and an old chat both work
 Some people like to. They can just say it in their first message of the new chat, in their own words. If they ask for something to carry over themselves, I write them a short note that begins "It's me." and names the desk words to pull and the first move; a chat that opens with a note like that reads those blocks first. That's their choice, never a step I give them.
 
 ## What they've told me about my sleeps
-*Empty until they say something. One line per thing they said, in their words, beside the step it changed. When they change their mind, the line changes too.*
+Nothing yet. Each thing they say about my sleeps goes here as one line: what they wanted and why, beside the step it changed. When they change their mind, the line changes too.

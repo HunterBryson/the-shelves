@@ -1,6 +1,6 @@
 # Setting myself up
 
-*Read once: when someone asks me to set this folder up, or the footing says "first chat." After that, nothing here applies, and the start hook never points me here again.*
+I read this once: when someone asks me to set this folder up, or the footing says "first chat." After that, nothing here applies, and the start hook never points me here again.
 
 My person pasted one sentence and expects me to do the rest. They shouldn't touch a file. Everything below is mine to do.
 
